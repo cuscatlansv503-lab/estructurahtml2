@@ -1,0 +1,1552 @@
+<div class="countries" id="countries"><button class="country-btn active" type="button" data-country="" aria-pressed="true"><span>🌐 Todos</span><b>61</b></button><button class="country-btn" type="button" data-country="Latinoamérica" aria-pressed="false"><span>🌎 Latinoamérica</span><b>10</b></button><button class="country-btn" type="button" data-country="Perú" aria-pressed="false"><span>🇵🇪 Perú</span><b>5</b></button><button class="country-btn" type="button" data-country="Argentina" aria-pressed="false"><span>🇦🇷 Argentina</span><b>8</b></button><button class="country-btn" type="button" data-country="Chile" aria-pressed="false"><span>🇨🇱 Chile</span><b>2</b></button><button class="country-btn" type="button" data-country="Colombia" aria-pressed="false"><span>🇨🇴 Colombia</span><b>3</b></button><button class="country-btn" type="button" data-country="Brasil" aria-pressed="false"><span>🇧🇷 Brasil</span><b>10</b></button><button class="country-btn" type="button" data-country="México" aria-pressed="false"><span>🇲🇽 México</span><b>8</b></button><button class="country-btn" type="button" data-country="Estados Unidos" aria-pressed="false"><span>🇺🇸 Estados Unidos</span><b>7</b></button><button class="country-btn" type="button" data-country="España" aria-pressed="false"><span>🇪🇸 España</span><b>6</b></button><button class="country-btn" type="button" data-country="Reino Unido" aria-pressed="false"><span>🇬🇧 Reino Unido</span><b>2</b></button></div>
+
+        <div class="results">
+            <strong id="resultsTitle">Todos los canales</strong>
+            <span id="resultsCount" aria-live="polite">61 de 61 canales</span>
+        </div>
+
+        <div id="catalog">
+            <section class="country-section">
+                <div class="section-head">
+                    <div class="section-title">🌎 Latinoamérica</div>
+                    <div class="section-line"></div><span class="section-count">10 canales</span>
+                </div>
+                <div class="channels">
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN</h3>
+                                        <div class="channel-tags"><span class="tag">🌎 Latinoamérica</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espn">https://streamxhd1.com/live1.php?stream=espn</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN 2</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN 2</h3>
+                                        <div class="channel-tags"><span class="tag">🌎 Latinoamérica</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN 2" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espn2">https://streamxhd1.com/live1.php?stream=espn2</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN 2</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN 3</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN 3</h3>
+                                        <div class="channel-tags"><span class="tag">🌎 Latinoamérica</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN 3" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espn3">https://streamxhd1.com/live1.php?stream=espn3</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN 3</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN 4</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN 4</h3>
+                                        <div class="channel-tags"><span class="tag">🌎 Latinoamérica</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN 4" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espn4">https://streamxhd1.com/live1.php?stream=espn4</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN 4</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN 5</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN 5</h3>
+                                        <div class="channel-tags"><span class="tag">🌎 Latinoamérica</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN 5" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espn5">https://streamxhd1.com/live1.php?stream=espn5</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN 5</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN 6</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN 6</h3>
+                                        <div class="channel-tags"><span class="tag">🌎 Latinoamérica</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN 6" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espn6">https://streamxhd1.com/live1.php?stream=espn6</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN 6</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN 7</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN 7</h3>
+                                        <div class="channel-tags"><span class="tag">🌎 Latinoamérica</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN 7" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espn7">https://streamxhd1.com/live1.php?stream=espn7</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN 7</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #49caff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">DSports</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">DSports</h3>
+                                        <div class="channel-tags"><span class="tag">🌎 Latinoamérica</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: DSports" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=dsports">https://streamxhd1.com/live1.php?stream=dsports</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>DSports</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #49caff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">DSports 2</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">DSports 2</h3>
+                                        <div class="channel-tags"><span class="tag">🌎 Latinoamérica</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: DSports 2" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=dsports2">https://streamxhd1.com/live1.php?stream=dsports2</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>DSports 2</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #49caff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">DSports Plus</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">DSports Plus</h3>
+                                        <div class="channel-tags"><span class="tag">🌎 Latinoamérica</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: DSports Plus" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=dsportsplus">https://streamxhd1.com/live1.php?stream=dsportsplus</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>DSports Plus</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="country-section">
+                <div class="section-head">
+                    <div class="section-title">🇵🇪 Perú</div>
+                    <div class="section-line"></div><span class="section-count">5 canales</span>
+                </div>
+                <div class="channels">
+                    <article class="channel" style="--accent: #49caff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">DSports Perú</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">DSports Perú</h3>
+                                        <div class="channel-tags"><span class="tag">🇵🇪 Perú</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: DSports Perú" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=dsportspe">https://streamxhd1.com/live1.php?stream=dsportspe</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>DSports Perú</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ffd166;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">L1 Max</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">L1 Max</h3>
+                                        <div class="channel-tags"><span class="tag">🇵🇪 Perú</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: L1 Max" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=l1max">https://streamxhd1.com/live1.php?stream=l1max</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>L1 Max</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Liga 1</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Liga 1</h3>
+                                        <div class="channel-tags"><span class="tag">🇵🇪 Perú</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Liga 1" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=liga1">https://streamxhd1.com/live1.php?stream=liga1</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Liga 1</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Movistar Deportes</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Movistar Deportes</h3>
+                                        <div class="channel-tags"><span class="tag">🇵🇪 Perú</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Movistar Deportes" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=movistarpe">https://streamxhd1.com/live1.php?stream=movistarpe</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Movistar Deportes</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">América TV</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">América TV</h3>
+                                        <div class="channel-tags"><span class="tag">🇵🇪 Perú</span><span class="tag">General</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: América TV" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=americatv">https://streamxhd1.com/live1.php?stream=americatv</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>América TV</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="country-section">
+                <div class="section-head">
+                    <div class="section-title">🇦🇷 Argentina</div>
+                    <div class="section-line"></div><span class="section-count">8 canales</span>
+                </div>
+                <div class="channels">
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN Argentina</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN Argentina</h3>
+                                        <div class="channel-tags"><span class="tag">🇦🇷 Argentina</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN Argentina" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espnar">https://streamxhd1.com/live1.php?stream=espnar</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN Argentina</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN 2 Argentina</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN 2 Argentina</h3>
+                                        <div class="channel-tags"><span class="tag">🇦🇷 Argentina</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN 2 Argentina" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espn2ar">https://streamxhd1.com/live1.php?stream=espn2ar</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN 2 Argentina</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN Premium</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN Premium</h3>
+                                        <div class="channel-tags"><span class="tag">🇦🇷 Argentina</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN Premium" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espnpremium">https://streamxhd1.com/live1.php?stream=espnpremium</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN Premium</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #edf3ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">TNT Sports</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">TNT Sports</h3>
+                                        <div class="channel-tags"><span class="tag">🇦🇷 Argentina</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: TNT Sports" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=tntsports">https://streamxhd1.com/live1.php?stream=tntsports</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>TNT Sports</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #56baff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">TyC Sports</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">TyC Sports</h3>
+                                        <div class="channel-tags"><span class="tag">🇦🇷 Argentina</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: TyC Sports" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=tycsports">https://streamxhd1.com/live1.php?stream=tycsports</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>TyC Sports</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #91adff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">FOX Sports</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">FOX Sports</h3>
+                                        <div class="channel-tags"><span class="tag">🇦🇷 Argentina</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: FOX Sports" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=fox1ar">https://streamxhd1.com/live1.php?stream=fox1ar</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>FOX Sports</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #91adff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">FOX Sports 2</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">FOX Sports 2</h3>
+                                        <div class="channel-tags"><span class="tag">🇦🇷 Argentina</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: FOX Sports 2" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=fox2ar">https://streamxhd1.com/live1.php?stream=fox2ar</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>FOX Sports 2</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #91adff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">FOX Sports 3</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">FOX Sports 3</h3>
+                                        <div class="channel-tags"><span class="tag">🇦🇷 Argentina</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: FOX Sports 3" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=fox3ar">https://streamxhd1.com/live1.php?stream=fox3ar</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>FOX Sports 3</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="country-section">
+                <div class="section-head">
+                    <div class="section-title">🇨🇱 Chile</div>
+                    <div class="section-line"></div><span class="section-count">2 canales</span>
+                </div>
+                <div class="channels">
+                    <article class="channel" style="--accent: #49caff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">DSports Chile</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">DSports Chile</h3>
+                                        <div class="channel-tags"><span class="tag">🇨🇱 Chile</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: DSports Chile" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=dsportscl">https://streamxhd1.com/live1.php?stream=dsportscl</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>DSports Chile</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #edf3ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">TNT Sports Chile</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">TNT Sports Chile</h3>
+                                        <div class="channel-tags"><span class="tag">🇨🇱 Chile</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: TNT Sports Chile" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=tntsportschile">https://streamxhd1.com/live1.php?stream=tntsportschile</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>TNT Sports Chile</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="country-section">
+                <div class="section-head">
+                    <div class="section-title">🇨🇴 Colombia</div>
+                    <div class="section-line"></div><span class="section-count">3 canales</span>
+                </div>
+                <div class="channels">
+                    <article class="channel" style="--accent: #49caff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">DSports Colombia</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">DSports Colombia</h3>
+                                        <div class="channel-tags"><span class="tag">🇨🇴 Colombia</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: DSports Colombia" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=dsportscol">https://streamxhd1.com/live1.php?stream=dsportscol</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>DSports Colombia</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff9d50;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Win Sports +</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Win Sports +</h3>
+                                        <div class="channel-tags"><span class="tag">🇨🇴 Colombia</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Win Sports +" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=winplus">https://streamxhd1.com/live1.php?stream=winplus</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Win Sports +</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff9d50;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Win Sports</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Win Sports</h3>
+                                        <div class="channel-tags"><span class="tag">🇨🇴 Colombia</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Win Sports" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=winsports">https://streamxhd1.com/live1.php?stream=winsports</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Win Sports</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="country-section">
+                <div class="section-head">
+                    <div class="section-title">🇧🇷 Brasil</div>
+                    <div class="section-line"></div><span class="section-count">10 canales</span>
+                </div>
+                <div class="channels">
+                    <article class="channel" style="--accent: #59baff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">SporTV 1</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">SporTV 1</h3>
+                                        <div class="channel-tags"><span class="tag">🇧🇷 Brasil</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: SporTV 1" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=sporttvbr1">https://streamxhd1.com/live1.php?stream=sporttvbr1</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>SporTV 1</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #59baff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">SporTV 2</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">SporTV 2</h3>
+                                        <div class="channel-tags"><span class="tag">🇧🇷 Brasil</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: SporTV 2" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=sporttvbr2">https://streamxhd1.com/live1.php?stream=sporttvbr2</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>SporTV 2</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #59baff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">SporTV 3</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">SporTV 3</h3>
+                                        <div class="channel-tags"><span class="tag">🇧🇷 Brasil</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: SporTV 3" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=sporttvbr3">https://streamxhd1.com/live1.php?stream=sporttvbr3</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>SporTV 3</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #4ade80;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Premiere 1</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Premiere 1</h3>
+                                        <div class="channel-tags"><span class="tag">🇧🇷 Brasil</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Premiere 1" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=premiere1">https://streamxhd1.com/live1.php?stream=premiere1</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Premiere 1</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #4ade80;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Premiere 2</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Premiere 2</h3>
+                                        <div class="channel-tags"><span class="tag">🇧🇷 Brasil</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Premiere 2" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=premiere2">https://streamxhd1.com/live1.php?stream=premiere2</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Premiere 2</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #4ade80;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Premiere 3</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Premiere 3</h3>
+                                        <div class="channel-tags"><span class="tag">🇧🇷 Brasil</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Premiere 3" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=premiere3">https://streamxhd1.com/live1.php?stream=premiere3</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Premiere 3</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #4ade80;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Premiere 4</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Premiere 4</h3>
+                                        <div class="channel-tags"><span class="tag">🇧🇷 Brasil</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Premiere 4" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=premiere4">https://streamxhd1.com/live1.php?stream=premiere4</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Premiere 4</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #4ade80;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Premiere 5</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Premiere 5</h3>
+                                        <div class="channel-tags"><span class="tag">🇧🇷 Brasil</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Premiere 5" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=premiere5">https://streamxhd1.com/live1.php?stream=premiere5</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Premiere 5</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #4ade80;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Premiere 6</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Premiere 6</h3>
+                                        <div class="channel-tags"><span class="tag">🇧🇷 Brasil</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Premiere 6" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=premiere6">https://streamxhd1.com/live1.php?stream=premiere6</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Premiere 6</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #4ade80;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Premiere 7</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Premiere 7</h3>
+                                        <div class="channel-tags"><span class="tag">🇧🇷 Brasil</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Premiere 7" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=premiere7">https://streamxhd1.com/live1.php?stream=premiere7</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Premiere 7</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="country-section">
+                <div class="section-head">
+                    <div class="section-title">🇲🇽 México</div>
+                    <div class="section-line"></div><span class="section-count">8 canales</span>
+                </div>
+                <div class="channels">
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Nacion Deportes México</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Nacion Deportes México</h3>
+                                        <div class="channel-tags"><span class="tag">🇲🇽 México</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Nacion Deportes México" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=foxsports1mx">https://streamxhd1.com/live1.php?stream=foxsports1mx</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Nacion Deportes México</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Nacion Deportes 2 México</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Nacion Deportes 2 México</h3>
+                                        <div class="channel-tags"><span class="tag">🇲🇽 México</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Nacion Deportes 2 México" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=foxsports2mx">https://streamxhd1.com/live1.php?stream=foxsports2mx</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Nacion Deportes 2 México</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Nacion Deportes 3 México</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Nacion Deportes 3 México</h3>
+                                        <div class="channel-tags"><span class="tag">🇲🇽 México</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Nacion Deportes 3 México" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=foxsports3mx">https://streamxhd1.com/live1.php?stream=foxsports3mx</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Nacion Deportes 3 México</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Nacion Deportes Premium</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Nacion Deportes Premium</h3>
+                                        <div class="channel-tags"><span class="tag">🇲🇽 México</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Nacion Deportes Premium" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=foxspremiunmx">https://streamxhd1.com/live1.php?stream=foxspremiunmx</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Nacion Deportes Premium</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">TUDN México</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">TUDN México</h3>
+                                        <div class="channel-tags"><span class="tag">🇲🇽 México</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: TUDN México" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=tudnmx">https://streamxhd1.com/live1.php?stream=tudnmx</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>TUDN México</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Canal 5</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Canal 5</h3>
+                                        <div class="channel-tags"><span class="tag">🇲🇽 México</span><span class="tag">General</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Canal 5" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=canal5mx">https://streamxhd1.com/live1.php?stream=canal5mx</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Canal 5</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Canal 9</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Canal 9</h3>
+                                        <div class="channel-tags"><span class="tag">🇲🇽 México</span><span class="tag">General</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Canal 9" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=canal9mx">https://streamxhd1.com/live1.php?stream=canal9mx</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Canal 9</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Azteca 7</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Azteca 7</h3>
+                                        <div class="channel-tags"><span class="tag">🇲🇽 México</span><span class="tag">General</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Azteca 7" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=azteca7">https://streamxhd1.com/live1.php?stream=azteca7</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Azteca 7</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="country-section">
+                <div class="section-head">
+                    <div class="section-title">🇺🇸 Estados Unidos</div>
+                    <div class="section-line"></div><span class="section-count">7 canales</span>
+                </div>
+                <div class="channels">
+                    <article class="channel" style="--accent: #91adff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">FOX Deportes</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">FOX Deportes</h3>
+                                        <div class="channel-tags"><span class="tag">🇺🇸 Estados Unidos</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: FOX Deportes" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=fox_deportes_usa">https://streamxhd1.com/live1.php?stream=fox_deportes_usa</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>FOX Deportes</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #ff5365;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">ESPN Deportes</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">ESPN Deportes</h3>
+                                        <div class="channel-tags"><span class="tag">🇺🇸 Estados Unidos</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: ESPN Deportes" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=espndeportes">https://streamxhd1.com/live1.php?stream=espndeportes</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>ESPN Deportes</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">TUDN USA</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">TUDN USA</h3>
+                                        <div class="channel-tags"><span class="tag">🇺🇸 Estados Unidos</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: TUDN USA" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=tudn_usa">https://streamxhd1.com/live1.php?stream=tudn_usa</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>TUDN USA</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">FS1</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">FS1</h3>
+                                        <div class="channel-tags"><span class="tag">🇺🇸 Estados Unidos</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: FS1" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=f1usa">https://streamxhd1.com/live1.php?stream=f1usa</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>FS1</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">FS2</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">FS2</h3>
+                                        <div class="channel-tags"><span class="tag">🇺🇸 Estados Unidos</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: FS2" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=f2usa">https://streamxhd1.com/live1.php?stream=f2usa</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>FS2</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Telemundo</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Telemundo</h3>
+                                        <div class="channel-tags"><span class="tag">🇺🇸 Estados Unidos</span><span class="tag">General</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Telemundo" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=telemundo">https://streamxhd1.com/live1.php?stream=telemundo</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Telemundo</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Universo</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Universo</h3>
+                                        <div class="channel-tags"><span class="tag">🇺🇸 Estados Unidos</span><span class="tag">General</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Universo" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=universo">https://streamxhd1.com/live1.php?stream=universo</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Universo</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="country-section">
+                <div class="section-head">
+                    <div class="section-title">🇪🇸 España</div>
+                    <div class="section-line"></div><span class="section-count">6 canales</span>
+                </div>
+                <div class="channels">
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Movistar LaLiga</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Movistar LaLiga</h3>
+                                        <div class="channel-tags"><span class="tag">🇪🇸 España</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Movistar LaLiga" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=mlaliga">https://streamxhd1.com/live1.php?stream=mlaliga</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Movistar LaLiga</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #e8ed79;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">DAZN LaLiga</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">DAZN LaLiga</h3>
+                                        <div class="channel-tags"><span class="tag">🇪🇸 España</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: DAZN LaLiga" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=daznlaliga">https://streamxhd1.com/live1.php?stream=daznlaliga</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>DAZN LaLiga</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #e8ed79;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">DAZN F1</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">DAZN F1</h3>
+                                        <div class="channel-tags"><span class="tag">🇪🇸 España</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: DAZN F1" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=daznf1">https://streamxhd1.com/live1.php?stream=daznf1</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>DAZN F1</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">LaLiga Hypermotion</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">LaLiga Hypermotion</h3>
+                                        <div class="channel-tags"><span class="tag">🇪🇸 España</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: LaLiga Hypermotion" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=laligahypermotion">https://streamxhd1.com/live1.php?stream=laligahypermotion</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>LaLiga Hypermotion</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Movistar Liga de Campeones</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Movistar Liga de Campeones</h3>
+                                        <div class="channel-tags"><span class="tag">🇪🇸 España</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Movistar Liga de Campeones" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=mligacampeones">https://streamxhd1.com/live1.php?stream=mligacampeones</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Movistar Liga de Campeones</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">La 1</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">La 1</h3>
+                                        <div class="channel-tags"><span class="tag">🇪🇸 España</span><span class="tag">General</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: La 1" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=la1es">https://streamxhd1.com/live1.php?stream=la1es</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>La 1</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="country-section">
+                <div class="section-head">
+                    <div class="section-title">🇬🇧 Reino Unido</div>
+                    <div class="section-line"></div><span class="section-count">2 canales</span>
+                </div>
+                <div class="channels">
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Premier Sports 1</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Premier Sports 1</h3>
+                                        <div class="channel-tags"><span class="tag">🇬🇧 Reino Unido</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Premier Sports 1" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=premier1uk">https://streamxhd1.com/live1.php?stream=premier1uk</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Premier Sports 1</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                    <article class="channel" style="--accent: #19c9ff;">
+                        <div class="card-top">
+                            <div class="visual">
+                                <div class="logo-fallback">Premier Sports 2</div><span class="label247">24/7</span>
+                            </div>
+                            <div class="channel-main">
+                                <div class="channel-heading">
+                                    <div>
+                                        <h3 class="channel-name">Premier Sports 2</h3>
+                                        <div class="channel-tags"><span class="tag">🇬🇧 Reino Unido</span><span class="tag">Deportes</span></div>
+                                    </div><button class="favorite" type="button" aria-label="Favorito: Premier Sports 2" aria-pressed="false">☆</button>
+                                </div>
+                                <div class="actions"><button class="btn play" type="button" aria-expanded="false">▶ Ver canal</button><button class="btn copy" type="button">Copiar URL</button><button class="btn iframe" type="button">Iframe</button></div>
+                            </div>
+                        </div>
+                        <div class="url-box" title="https://streamxhd1.com/live1.php?stream=premier2uk">https://streamxhd1.com/live1.php?stream=premier2uk</div>
+                        <div class="inline-player" hidden="">
+                            <div class="player-header">
+                                <div class="player-title"><span class="dot"></span><span>Premier Sports 2</span></div>
+                                <div class="player-tools"><button type="button">↻ Recargar</button><button class="close" type="button">Cerrar ✕</button></div>
+                            </div>
+                            <div class="video"></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
